@@ -1,0 +1,4 @@
+=== LOW STOCK PRODUCT REPORT ===
+
+ID: 5 | Name: cake | Qty: 2 | Price: 1000.0
+ID: 6 | Name: biscuit | Qty: 3 | Price: 150.0
